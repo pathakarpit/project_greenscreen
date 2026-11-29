@@ -10,7 +10,7 @@ class Solution:
 
     def solve(self, head):
         if not head:
-            return head
+            return None
 
         even_head = ListNode(0)
         odd_head = ListNode(0)
