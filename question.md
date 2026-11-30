@@ -7,25 +7,31 @@
 
 ## Problem Statement
 
-```
-Title: Divide Linked List into Even and Odd Parts
+**Title:** 
+Separate Even and Odd Nodes in a Linked List
 
-Description: 
-Given the head of a singly linked list, write a function to divide the linked list into two parts: one with even numbers and one with odd numbers, and return the head of the modified list.
+**Description:**
+Given the head of a singly-linked list, rearrange the nodes such that all even-valued nodes appear before all odd-valued nodes.
 
-Examples:
-Input: 1 -> 2 -> 2 -> 3 -> 2
-Output: 1 -> 3 -> 2 -> 2 -> 2
+**Examples:**
 
-Input: 2 -> 1 -> 4 -> 3 -> 5
-Output: 2 -> 4 -> 1 -> 3 -> 5
+1. **Input:** 
+1 -> 2 -> 3 -> 4
+**Output:** 
+2 -> 4 -> 1 -> 3
 
-Input: 1 -> 3 -> 5 -> 7 -> 9
-Output: 1 -> 3 -> 5 -> 7 -> 9
+2. **Input:** 
+1 -> 3 -> 5 -> 7
+**Output:** 
+3 -> 7 -> 1 -> 5
 
-Constraints:
-- N represents the number of nodes in the linked list.
-- 1 <= N <= 10^5
-- The linked list nodes contain integers.
-- The input linked list is guaranteed to be non-empty.
-```
+3. **Input:** 
+2 -> 4 -> 6 -> 8
+**Output:** 
+2 -> 4 -> 6 -> 8
+
+**Constraints:**
+1. The linked list is non-empty.
+2. The linked list has a maximum of 10^5 nodes.
+3. Each node's value is an integer between -10^5 and 10^5.
+4. There are no cycles in the linked list.
