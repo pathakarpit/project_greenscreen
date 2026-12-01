@@ -7,31 +7,14 @@
 
 ## Problem Statement
 
-**Title:** 
-Separate Even and Odd Nodes in a Linked List
+**Title:** Separate Linked List into Even and Odd Parts
 
-**Description:**
-Given the head of a singly-linked list, rearrange the nodes such that all even-valued nodes appear before all odd-valued nodes.
+**Description:** Given the head of a linked list, separate it into two parts: even-indexed nodes and odd-indexed nodes. The even-indexed nodes should be sorted in ascending order, while the odd-indexed nodes should be sorted in descending order. Return the head of the modified linked list.
 
 **Examples:**
 
-1. **Input:** 
-1 -> 2 -> 3 -> 4
-**Output:** 
-2 -> 4 -> 1 -> 3
+1. Input: `head = 1 -> 2 -> 3 -> 4 -> 5`, Output: `even = 2 -> 4, odd = 1 -> 3 -> 5`
+2. Input: `head = 2 -> 4 -> 6 -> 8 -> 10`, Output: `even = 2 -> 4 -> 6 -> 8 -> 10, odd = None`
+3. Input: `head = 1 -> 3 -> 5 -> 7 -> 9`, Output: `even = None, odd = 1 -> 3 -> 5 -> 7 -> 9`
 
-2. **Input:** 
-1 -> 3 -> 5 -> 7
-**Output:** 
-3 -> 7 -> 1 -> 5
-
-3. **Input:** 
-2 -> 4 -> 6 -> 8
-**Output:** 
-2 -> 4 -> 6 -> 8
-
-**Constraints:**
-1. The linked list is non-empty.
-2. The linked list has a maximum of 10^5 nodes.
-3. Each node's value is an integer between -10^5 and 10^5.
-4. There are no cycles in the linked list.
+**Constraints:** 1 <= N <= 10^5, where N is the number of nodes in the linked list. The linked list may be empty. Each node's value is a positive integer.
