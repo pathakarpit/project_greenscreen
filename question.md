@@ -7,14 +7,25 @@
 
 ## Problem Statement
 
-**Title:** Separate Linked List into Even and Odd Parts
+**Problem Statement:**
+**Title:** 
+ Find the first duplicate in an array
 
-**Description:** Given the head of a linked list, separate it into two parts: even-indexed nodes and odd-indexed nodes. The even-indexed nodes should be sorted in ascending order, while the odd-indexed nodes should be sorted in descending order. Return the head of the modified linked list.
+**Description:**
+Write a function that takes an array of integers as input and returns the index of the first duplicate element. If no duplicates are found, return -1.
 
 **Examples:**
 
-1. Input: `head = 1 -> 2 -> 3 -> 4 -> 5`, Output: `even = 2 -> 4, odd = 1 -> 3 -> 5`
-2. Input: `head = 2 -> 4 -> 6 -> 8 -> 10`, Output: `even = 2 -> 4 -> 6 -> 8 -> 10, odd = None`
-3. Input: `head = 1 -> 3 -> 5 -> 7 -> 9`, Output: `even = None, odd = 1 -> 3 -> 5 -> 7 -> 9`
+* Input: [2, 1, 3, 4, 2]
+Output: 3 (the first duplicate is 2, which appears for the second time at index 3)
 
-**Constraints:** 1 <= N <= 10^5, where N is the number of nodes in the linked list. The linked list may be empty. Each node's value is a positive integer.
+* Input: [1, 2, 3, 4, 5]
+Output: -1 (no duplicates found)
+
+* Input: [2, 2, 3, 4, 5]
+Output: 1 (the first duplicate is 2, which appears for the second time at index 1)
+
+**Constraints:**
+1 <= N <= 10^5 (the input array will have at most 100,000 elements)
+
+No solution code is included in the answer. Only the problem statement, examples, and constraints are provided.

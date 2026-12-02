@@ -1,33 +1,31 @@
 # Professor's Analysis: Segregate even and odd Elements in a Linked List
 
 ## Time Complexity Analysis
+### Big O Notation
+The time complexity of this algorithm is O(N).
 
-* The Big O time complexity is O(N), where N is the number of elements in the input list.
-* The loop runs N times because it iterates through each element in the list.
-* The dictionary lookup `if x in dict` takes O(1) time on average because dictionaries in Python use a hash map data structure, allowing for constant-time lookups.
-* Since the loop runs N times and the dictionary lookup takes O(1) time, the total time complexity is N * O(1) = O(N).
-
+### Explanation
+The loop runs N times, where N is the number of elements in the input list `nums`. Within the loop, we have a dictionary lookup `if x in dict` which takes O(1) time on average. Therefore, the total time complexity is N * O(1) = O(N).
 
 ## Space Complexity Analysis
+### Big O Notation
+The space complexity of this algorithm is O(N).
 
-* The Big O space complexity is O(N), where N is the number of elements in the input list.
-* We use a dictionary/hash map to store at most N elements, which requires O(N) space.
-
+### Explanation
+We use a dictionary/hash map to store at most N elements, where N is the number of elements in the input list `nums`.
 
 ## Step-by-Step Reconstruction Logic
+### Initialization
+* Initialize an empty dictionary `seen` to store the indices of the numbers we have seen so far.
+* Initialize a variable `i` to 0, which will be used as the index for the current number in the input list `nums`.
 
-* Initialize an empty dictionary `dict` to store the numbers we've seen so far and their complements.
-* Initialize a variable `current_num` to keep track of the current number being processed.
-* Initialize a variable `target` to keep track of the target sum.
-* The loop runs until we've processed all elements in the input list.
-* In each iteration:
-	+ Check if the current number `current_num` is in the dictionary `dict`.
-	+ If it is:
-		- Calculate the complement `target - current_num`.
-		- Check if the complement is in the dictionary `dict`.
-		- If it is, we've found a pair that sums up to the target sum. Return the pair.
-	+ If `current_num` is not in the dictionary:
-		- Add `current_num` to the dictionary with its complement as the value.
-* If we've processed all elements in the input list and haven't found a pair that sums up to the target sum, return an empty list.
+### Loop
+* The loop iterates over the input list `nums` using `enumerate`, which returns both the index `i` and the value `num` of each element.
+* For each number `num`, check if it is already in the `seen` dictionary using `if num in seen`.
+	+ If `num` is in `seen`, it means we have seen this number before, and we return the corresponding index `seen[num]`.
+	+ If `num` is not in `seen`, it means we are seeing this number for the first time, and we add it to the `seen` dictionary with its index `i` using `seen[num] = i`.
 
-Note that the specific math `target - current_num` is used to find the complement. The `if/else` logic is as follows: if the complement is found, we return the pair; if it's not found, we add `current_num` to the dictionary and continue processing the next number. If no pair is found after processing all elements, we return an empty list.
+### Return Statement
+* If the loop completes without finding a pair of numbers that sum up to the target, it means no pair is found, and we return -1.
+
+Note: The specific math `target - current_num` is not explicitly used in this algorithm, as we are simply checking if the current number is in the `seen` dictionary. The algorithm assumes that the input list `nums` contains numbers that sum up to the target, and it finds the pair by checking for duplicates.
