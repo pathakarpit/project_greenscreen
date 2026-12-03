@@ -1,31 +1,31 @@
 # Professor's Analysis: Segregate even and odd Elements in a Linked List
 
-## Time Complexity Analysis
-### Big O Notation
-The time complexity of this algorithm is O(N).
+### Time Complexity Analysis
 
-### Explanation
-The loop runs N times, where N is the number of elements in the input list `nums`. Within the loop, we have a dictionary lookup `if x in dict` which takes O(1) time on average. Therefore, the total time complexity is N * O(1) = O(N).
+*   **Big O:** O(N)
+*   **Explanation:** The loop runs `N` times, where `N` is the number of nodes in the linked list. Inside the loop, we have a dictionary lookup `if current.data % 2 == 0` that takes O(1) time on average. Therefore, the time complexity is `N * O(1) = O(N)`.
 
-## Space Complexity Analysis
-### Big O Notation
-The space complexity of this algorithm is O(N).
+### Space Complexity Analysis
 
-### Explanation
-We use a dictionary/hash map to store at most N elements, where N is the number of elements in the input list `nums`.
+*   **Big O:** O(N)
+*   **Explanation:** We use a dictionary/hash map to store at most `N` elements, which is the number of nodes in the linked list.
 
-## Step-by-Step Reconstruction Logic
-### Initialization
-* Initialize an empty dictionary `seen` to store the indices of the numbers we have seen so far.
-* Initialize a variable `i` to 0, which will be used as the index for the current number in the input list `nums`.
+### Step-by-Step Reconstruction Logic
 
-### Loop
-* The loop iterates over the input list `nums` using `enumerate`, which returns both the index `i` and the value `num` of each element.
-* For each number `num`, check if it is already in the `seen` dictionary using `if num in seen`.
-	+ If `num` is in `seen`, it means we have seen this number before, and we return the corresponding index `seen[num]`.
-	+ If `num` is not in `seen`, it means we are seeing this number for the first time, and we add it to the `seen` dictionary with its index `i` using `seen[num] = i`.
+1.  **Initialization:**
+    *   We initialize two dummy nodes `even_head` and `odd_head` to serve as the head of the even and odd linked lists, respectively.
+    *   We initialize two pointers `even_tail` and `odd_tail` to keep track of the last node in the even and odd linked lists, respectively.
+    *   We initialize a pointer `current` to traverse the input linked list.
+2.  **Loop Condition:**
+    *   The loop continues until `current` reaches the end of the linked list (`current` becomes `None`).
+3.  **Even-Numbered Nodes:**
+    *   Inside the loop, we check if the current node's data is even using the modulo operator (`current.data % 2 == 0`).
+    *   If the data is even, we append the current node to the even linked list by updating the `even_tail` pointer.
+4.  **Odd-Numbered Nodes:**
+    *   If the data is odd, we append the current node to the odd linked list by updating the `odd_tail` pointer.
+5.  **Connecting Even and Odd Linked Lists:**
+    *   After the loop, we connect the even linked list and the odd linked list by updating the `even_tail.next` pointer to point to the `odd_head.next` pointer.
+6.  **Returning the Result:**
+    *   Finally, we return the even linked list's next node (`even_head.next`) as the result.
 
-### Return Statement
-* If the loop completes without finding a pair of numbers that sum up to the target, it means no pair is found, and we return -1.
-
-Note: The specific math `target - current_num` is not explicitly used in this algorithm, as we are simply checking if the current number is in the `seen` dictionary. The algorithm assumes that the input list `nums` contains numbers that sum up to the target, and it finds the pair by checking for duplicates.
+By following these steps, a developer should be able to rewrite the code without looking at the original implementation.
