@@ -7,20 +7,26 @@
 
 ## Problem Statement
 
-**Title:** Segregate Even and Odd Nodes in a Linked List
+### Title:
+Segregate Even and Odd Elements in a Linked List
 
-**Description:** Given a singly linked list, rearrange the list in place so that all nodes containing even values appear before nodes containing odd values. Return the head of the modified linked list. Note that the relative order of the even nodes and the odd nodes should remain unchanged.
 
-**Examples:**
+### Description:
+To segregate even and odd elements in a linked list, we can separate the even and odd elements into two different lists, then merge them in the order of even -> odd. We can achieve this by using a two-pointer approach, where we traverse the linked list and separate the even and odd elements into two different lists. After that, we can merge the even and odd lists to get the final result.
 
-1. Input: `8 -> 2 -> 4 -> 6 -> 17 -> 15 -> 9`
-Output: `8 -> 2 -> 4 -> 6 -> 17 -> 15 -> 9`
-Explanation: Since 8, 2, 4, and 6 are even, they appear first in the list, followed by the odd numbers 17, 15, and 9.
 
-2. Input: `1 -> 3 -> 5 -> 7`
-Output: `1 -> 3 -> 5 -> 7`
-Explanation: There is no even number, so no modification is needed.
+### Examples:
+1. Input: Linked List: 2 -> 4 -> 6 -> 7 -> 9
+   Output: Even List: 2 -> 4 -> 6, Odd List: 7 -> 9
 
-**Constraints:** The input linked list can have at most `10^5` nodes, and the values of the nodes can range from `-10^5` to `10^5`. The linked list is represented as a singly linked list, where each node has a `data` attribute representing the node's value and a `next` attribute pointing to the next node in the list.
 
-**Note:** The solution should be implemented in a way that modifies the original linked list in place, without creating a new linked list. The time complexity should be O(n), where n is the number of nodes in the linked list, and the space complexity should be O(1), as no additional space is required beyond the input linked list.
+2. Input: Linked List: 1 -> 3 -> 5 -> 2 -> 4
+   Output: Even List: 2 -> 4, Odd List: 1 -> 3 -> 5
+
+
+3. Input: Linked List: 10 -> 12 -> 15 -> 8 -> 20
+   Output: Even List: 10 -> 12 -> 8 -> 20, Odd List: 15
+
+
+### Constraints:
+1 <= N <= 10^5 (where N is the number of nodes in the linked list)

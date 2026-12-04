@@ -3,7 +3,7 @@
 # Link: https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/
 
 class Solution:
-    def solve(self, head):
+    def solve(self, head: ListNode) -> ListNode:
         if not head:
             return head
         
@@ -14,7 +14,7 @@ class Solution:
         current = head
         
         while current:
-            if current.data % 2 == 0:
+            if current.val % 2 == 0:
                 even_tail.next = current
                 even_tail = even_tail.next
             else:
