@@ -3,29 +3,15 @@
 # Link: https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/
 
 class Solution:
-    def solve(self, head: ListNode) -> ListNode:
-        if not head:
-            return head
-        
-        even_head = ListNode(0)
-        odd_head = ListNode(0)
-        even_tail = even_head
-        odd_tail = odd_head
-        current = head
-        
-        while current:
-            if current.val % 2 == 0:
-                even_tail.next = current
-                even_tail = even_tail.next
-            else:
-                odd_tail.next = current
-                odd_tail = odd_tail.next
-            current = current.next
-        
-        even_tail.next = odd_head.next
-        odd_tail.next = None
-        
-        return even_head.next
+    def solve(self, N: int) -> list:
+        if N == 0:
+            return []
+        elif N == 1:
+            return [0]
+        fib_sequence = [0, 1]
+        for i in range(2, N):
+            fib_sequence.append(fib_sequence[-1] + fib_sequence[-2])
+        return fib_sequence[:N]
 
 ########################################
 # if __name__ == '__main__':

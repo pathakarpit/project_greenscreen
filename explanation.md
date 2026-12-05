@@ -2,29 +2,38 @@
 
 ```
 ## Time Complexity Analysis
-The time complexity of the given Python code is O(N), where N is the number of nodes in the linked list.
+### Big O Notation
+The time complexity of the given Python solution is O(N), where N is the number of elements in the input.
+
+### Explanation
+The loop runs N times, and each iteration performs a dictionary lookup `if x in dict`, which takes O(1) time on average. Therefore, the total time complexity is N * O(1) = O(N).
 
 ## Space Complexity Analysis
-The space complexity of the given Python code is O(N), where N is the number of nodes in the linked list.
+### Big O Notation
+The space complexity of the given Python solution is O(N), where N is the number of elements in the input.
+
+### Explanation
+We use a dictionary/hash map to store at most N elements.
 
 ## Step-by-Step Reconstruction Logic
-### Step 1: Initialize Variables
-* `even_head` and `odd_head` are initialized as dummy nodes to serve as the head of the even and odd linked lists, respectively.
-* `even_tail` and `odd_tail` are initialized as pointers to the tail of the even and odd linked lists, respectively.
-* `current` is initialized as a pointer to the head of the linked list.
+### Initialization
+* The function `solve` is defined, which takes an integer `N` as input and returns a list of integers.
+* The function initializes an empty list `fib_sequence` to store the Fibonacci sequence.
 
-### Step 2: Loop Condition
-The loop condition is `while current`, which means the loop will continue until we reach the end of the linked list.
+### Loop Condition
+* The function uses a loop that runs `N` times, starting from `2` and ending at `N`.
 
-### Step 3: Conditional Logic Inside the Loop
-Inside the loop, we check if the current node's value is even using the condition `if current.val % 2 == 0`. If it is even, we update the `even_tail` pointer to point to the current node.
+### Loop Body
+* In each iteration, the function appends the sum of the last two elements in the `fib_sequence` list to the end of the list.
 
-### Step 4: Updating Pointers
-If the current node's value is even, we set `even_tail.next` to point to the current node and then move `even_tail` one step forward. Similarly, if the current node's value is odd, we set `odd_tail.next` to point to the current node and then move `odd_tail` one step forward.
+### Return Statement
+* After the loop finishes, the function returns the first `N` elements of the `fib_sequence` list.
 
-### Step 5: Finalizing the Linked Lists
-After the loop, we set `even_tail.next` to point to `odd_head.next` and `odd_tail.next` to `None`.
-
-### Step 6: Return Statement
-Finally, we return `even_head.next` as the head of the new linked list.
+### Reconstruction Steps
+* Initialize an empty list `fib_sequence` to store the Fibonacci sequence.
+* If `N` is 0, return an empty list.
+* If `N` is 1, return the list `[0]`.
+* Loop `N` times, starting from `2`:
+	+ Append the sum of the last two elements in the `fib_sequence` list to the end of the list.
+* Return the first `N` elements of the `fib_sequence` list.
 ```

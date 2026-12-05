@@ -7,26 +7,17 @@
 
 ## Problem Statement
 
-### Title:
-Segregate Even and Odd Elements in a Linked List
-
-
-### Description:
-To segregate even and odd elements in a linked list, we can separate the even and odd elements into two different lists, then merge them in the order of even -> odd. We can achieve this by using a two-pointer approach, where we traverse the linked list and separate the even and odd elements into two different lists. After that, we can merge the even and odd lists to get the final result.
-
-
-### Examples:
-1. Input: Linked List: 2 -> 4 -> 6 -> 7 -> 9
-   Output: Even List: 2 -> 4 -> 6, Odd List: 7 -> 9
-
-
-2. Input: Linked List: 1 -> 3 -> 5 -> 2 -> 4
-   Output: Even List: 2 -> 4, Odd List: 1 -> 3 -> 5
-
-
-3. Input: Linked List: 10 -> 12 -> 15 -> 8 -> 20
-   Output: Even List: 10 -> 12 -> 8 -> 20, Odd List: 15
-
-
-### Constraints:
-1 <= N <= 10^5 (where N is the number of nodes in the linked list)
+**Title:**  
+Fibonacci Series Generator  
+**Description:**  
+Write a function that generates the first N Fibonacci numbers. The function should take an integer N as input and return a list of the first N Fibonacci numbers.  
+**Examples:**  
+1. Input: N = 5  
+Output: [0, 1, 1, 2, 3]  
+2. Input: N = 3  
+Output: [0, 1, 1]  
+3. Input: N = 1  
+Output: [0]  
+**Constraints:**  
+1. N is a positive integer.  
+2. N <= 10^6.
