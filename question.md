@@ -7,22 +7,26 @@
 
 ## Problem Statement
 
-**Title:** Separate Even and Odd Nodes in a Linked List
+**Title:** Rearrange Even and Odd Nodes in a Linked List
 
-**Description:** Given the head of a linked list, separate even and odd nodes while maintaining their original order. Even nodes should be placed before odd nodes in the resulting linked list.
+**Description:** Given the head of a linked list, rearrange the nodes such that all even nodes come first, followed by all odd nodes. Maintain the original order of even and odd nodes.
 
 **Examples:**
 
-1. **Input:** Original linked list: 0 -> 1 -> 4 -> 6 -> 9 -> 10 -> 11
-   **Output:** Modified linked list: 0 -> 4 -> 6 -> 10 -> 1 -> 9 -> 11
+1. **Example 1:**
+   - Original Linked List: 1 -> 2 -> 3 -> 4 -> 5
+   - Rearranged Linked List: 2 -> 4 -> 1 -> 3 -> 5
 
-2. **Input:** Original linked list: 1 -> 3 -> 5 -> 7
-   **Output:** Modified linked list: 1 -> 3 -> 5 -> 7
+2. **Example 2:**
+   - Original Linked List: 2 -> 4 -> 6 -> 1 -> 3
+   - Rearranged Linked List: 2 -> 4 -> 6 -> 1 -> 3
 
-3. **Input:** Original linked list: 2 -> 4 -> 6 -> 8
-   **Output:** Modified linked list: 2 -> 4 -> 6 -> 8
+3. **Example 3:**
+   - Original Linked List: 1 -> 3 -> 5 -> 7 -> 9
+   - Rearranged Linked List: 1 -> 3 -> 5 -> 7 -> 9
 
-**Constraints:** 
-- The linked list contains only integers.
-- The linked list can be empty (i.e., the head is nullptr).
-- The number of nodes in the linked list can be up to 10^5.
+**Constraints:**
+
+- The linked list may be empty.
+- Each node's data value may be any integer (positive, negative, or zero).
+- The number of nodes in the linked list is not limited.
