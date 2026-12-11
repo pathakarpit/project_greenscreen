@@ -1,42 +1,32 @@
 # Professor's Analysis: Segregate even and odd Elements in a Linked List
 
-```
 ## Time Complexity Analysis
 
-* The loop runs `N` times, where `N` is the number of nodes in the linked list.
+* Big O: O(N)
+* The loop runs N times, where N is the number of nodes in the linked list.
 * The dictionary lookup `if x in dict` takes O(1) time on average.
-* Therefore, `N * O(1) = O(N)`.
+* Therefore, N * O(1) = O(N).
 
 ## Space Complexity Analysis
 
-* The space complexity is O(N), where `N` is the number of nodes in the linked list.
-* We use a dictionary/hash map to store at most `N` elements.
+* Big O: O(N)
+* We use a dictionary/hash map to store at most N elements.
+
 
 ## Step-by-Step Reconstruction Logic
 
-### Initialization
-
-* `even_head` and `odd_head` are initialized as dummy nodes to simplify the code.
-* `even` and `odd` are initialized as pointers to the beginning of the even and odd linked lists, respectively.
-* `current` is initialized as a pointer to the head of the linked list.
-
-### Loop Condition
-
-* The loop condition is `while current:`, which means the loop will continue as long as `current` is not `None`.
-
-### Loop Body
-
-* Inside the loop body, we check if the current node's value is even or odd.
-* If the current node's value is even, we set `even.next` to the current node and move `even` to the next node.
-* If the current node's value is odd, we set `odd.next` to the current node and move `odd` to the next node.
-* We move `current` to the next node.
-
-### Handling Even and Odd Nodes
-
-* After the loop, we set `even.next` to `odd_head.next` to connect the even linked list to the odd linked list.
-* We set `odd.next` to `None` to prevent infinite loops.
-
-### Final Return Statement
-
-* Finally, we return `even_head.next`, which is the head of the merged linked list.
-```
+* **Initialization**: 
+  * We initialize four pointers: `even_head`, `even_tail`, `odd_head`, and `odd_tail`, to `None`.
+  * We initialize a pointer `current` to the `head` of the linked list.
+* **Loop**:
+  + We loop through each node in the linked list.
+  + For each node, we check if its value is even or odd by using the modulus operator `%`.
+  + If the value is even, we add it to the `even` linked list. If `even_head` is `None`, we set `even_head` and `even_tail` to the current node. Otherwise, we add the current node to the end of the `even` linked list by setting `even_tail.next` to the current node and updating `even_tail`.
+  + If the value is odd, we add it to the `odd` linked list. If `odd_head` is `None`, we set `odd_head` and `odd_tail` to the current node. Otherwise, we add the current node to the end of the `odd` linked list by setting `odd_tail.next` to the current node and updating `odd_tail`.
+  + We move the `current` pointer to the next node in the linked list.
+* **Connecting even and odd linked lists**:
+  + If `even_tail` is not `None`, we set `even_tail.next` to the `odd_head` node.
+  + If `odd_tail` is not `None`, we set `odd_tail.next` to `None` to break the linked list.
+* **Returning the result**:
+  + We return `even_head` if it is not `None`, which means we found a pair of even and odd nodes.
+  + Otherwise, we return the original `head` of the linked list, which means we did not find a pair of even and odd nodes.

@@ -7,26 +7,22 @@
 
 ## Problem Statement
 
-**Title:** Rearrange Even and Odd Nodes in a Linked List
+**Title:** Move Even Nodes to the Front of a Linked List
 
-**Description:** Given the head of a linked list, rearrange the nodes such that all even nodes come first, followed by all odd nodes. Maintain the original order of even and odd nodes.
+**Description:** Given a linked list, move all even nodes to the front of the list while maintaining the relative order of even and odd nodes. If there are no even nodes, return the original list.
 
 **Examples:**
 
-1. **Example 1:**
-   - Original Linked List: 1 -> 2 -> 3 -> 4 -> 5
-   - Rearranged Linked List: 2 -> 4 -> 1 -> 3 -> 5
-
-2. **Example 2:**
-   - Original Linked List: 2 -> 4 -> 6 -> 1 -> 3
-   - Rearranged Linked List: 2 -> 4 -> 6 -> 1 -> 3
-
-3. **Example 3:**
-   - Original Linked List: 1 -> 3 -> 5 -> 7 -> 9
-   - Rearranged Linked List: 1 -> 3 -> 5 -> 7 -> 9
+1.  Input: `1 -> 2 -> 3 -> 4 -> 5`
+    Output: `2 -> 4 -> 1 -> 3 -> 5`
+2.  Input: `1 -> 3 -> 5`
+    Output: `1 -> 3 -> 5` (no even nodes)
+3.  Input: `2 -> 4 -> 6`
+    Output: `2 -> 4 -> 6` (all nodes are even)
 
 **Constraints:**
 
-- The linked list may be empty.
-- Each node's data value may be any integer (positive, negative, or zero).
-- The number of nodes in the linked list is not limited.
+*   The linked list may be empty.
+*   Each node in the linked list has a `data` attribute representing the node's value.
+*   The linked list is represented as a sequence of nodes, where each node points to the next node in the list.
+*   The problem assumes that the linked list is represented using a `Node` struct or class with the `data` attribute.

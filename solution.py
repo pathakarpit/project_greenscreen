@@ -6,24 +6,36 @@ class Solution:
     def solve(self, head):
         if not head:
             return head
-        
-        even_head = even = ListNode(0)
-        odd_head = odd = ListNode(0)
-        
+
+        even_head = None
+        even_tail = None
+        odd_head = None
+        odd_tail = None
         current = head
+
         while current:
-            if current.val % 2 == 0:
-                even.next = current
-                even = even.next
+            if current.data % 2 == 0:
+                if even_head is None:
+                    even_head = current
+                    even_tail = even_head
+                else:
+                    even_tail.next = current
+                    even_tail = even_tail.next
             else:
-                odd.next = current
-                odd = odd.next
+                if odd_head is None:
+                    odd_head = current
+                    odd_tail = odd_head
+                else:
+                    odd_tail.next = current
+                    odd_tail = odd_tail.next
             current = current.next
-        
-        even.next = odd_head.next
-        odd.next = None
-        
-        return even_head.next
+
+        if even_tail:
+            even_tail.next = odd_head
+        if odd_tail:
+            odd_tail.next = None
+
+        return even_head if even_head else head
 
 ########################################
 # if __name__ == '__main__':
