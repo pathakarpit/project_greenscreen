@@ -7,20 +7,23 @@
 
 ## Problem Statement
 
-Remove Even Nodes from Linked List and Construct New Linked List
-Description: Remove all even nodes from the linked list, use the removed nodes to construct a new linked list, and join these two linked lists to get the final linked list.
-Examples:
+**Title:** Separate Even and Odd Nodes in a Linked List
 
-1. **Input:** `1 -> 2 -> 3 -> 4 -> 5`
-**Output:** `1 -> 3 -> 5 -> 2 -> 4`
+**Description:** Given a linked list, separate even and odd nodes while maintaining their original order. Create a new list to store the even nodes and append the remaining odd nodes to it.
 
-2. **Input:** `1 -> 2 -> 3 -> 4 -> 5 -> 6`
-**Output:** `1 -> 3 -> 5 -> 2 -> 4 -> 6`
+**Examples:**
 
-3. **Input:** `1 -> 2 -> 3`
-**Output:** `1 -> 3 -> 2`
+* Example 1:
+  - Input: 0->1->4->6->9->10->11
+  - Output: 4->6->10->0->1->9->11
+* Example 2:
+  - Input: 2->3->5->7->8->10
+  - Output: 2->8->10->3->5->7
+* Example 3:
+  - Input: 1->3->5->7->9
+  - Output: 1->3->5->7->9 (no even nodes)
 
-Constraints:
-* The linked list is non-empty and has at least 1 node.
-* The nodes are numbered starting from 1.
-* The input linked list can have any number of nodes.
+**Constraints:** 
+- The linked list can contain nodes with values ranging from 0 to 10^5.
+- The number of nodes in the linked list is less than or equal to 10^5.
+- The input linked list is non-empty.
