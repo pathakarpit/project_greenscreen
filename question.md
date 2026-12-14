@@ -7,23 +7,26 @@
 
 ## Problem Statement
 
-**Title:** Separate Even and Odd Nodes in a Linked List
+**Title:** Segregate even and odd nodes in a Linked List 
 
-**Description:** Given a linked list, separate even and odd nodes while maintaining their original order. Create a new list to store the even nodes and append the remaining odd nodes to it.
+**Description:** Given a singly linked list , rearrange the list in place so that all nodes containing even values appear before nodes containing odd values.
+
+The Idea is to traverse the list and extract all even nodes while maintaining order. Build a separate even list and finally append the remaining odd nodes.
 
 **Examples:**
 
-* Example 1:
-  - Input: 0->1->4->6->9->10->11
-  - Output: 4->6->10->0->1->9->11
-* Example 2:
-  - Input: 2->3->5->7->8->10
-  - Output: 2->8->10->3->5->7
-* Example 3:
-  - Input: 1->3->5->7->9
-  - Output: 1->3->5->7->9 (no even nodes)
+1. Input: 2 -> 3 -> 5 -> 7 -> 11
+   Output: 2 -> 3 -> 5 -> 7 -> 11
 
-**Constraints:** 
-- The linked list can contain nodes with values ranging from 0 to 10^5.
-- The number of nodes in the linked list is less than or equal to 10^5.
-- The input linked list is non-empty.
+2. Input: 10 -> 20 -> 30
+   Output: 10 -> 20 -> 30
+
+3. Input: 1 -> 3 -> 5
+   Output: 1 -> 3 -> 5
+
+**Constraints:**
+
+* 1 <= N <= 10^5 (number of nodes in the linked list)
+* 0 <= data <= 10^9 (value of each node)
+
+Note: The solution code is removed to maintain the problem statement format.
