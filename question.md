@@ -7,29 +7,25 @@
 
 ## Problem Statement
 
-```
-Title: Segregate Even and Odd Elements in a Linked List
+**Title:** Divide Linked List into Even and Odd Nodes
 
-Description: 
-Given a linked list, segregate even and odd elements in the linked list.
+**Description:** Given a singly linked list, write a function to divide the list into two separate linked lists, one containing even nodes and the other containing odd nodes. The even nodes list should be at the beginning of the modified linked list.
 
-Examples:
+**Examples:**
 
-Example 1:
-Input:  Linked List: 1 -> 2 -> 3 -> 4
-Output:  Even List: 2 -> 4, Odd List: 1 -> 3
+1. Input: 0 -> 1 -> 4 -> 6 -> 9 -> 10 -> 11
+Output: 0 -> 4 -> 6 -> 10 -> 1 -> 9 -> 11
 
-Example 2:
-Input:  Linked List: 2 -> 4 -> 6 -> 8
-Output:  Even List: 2 -> 4 -> 6 -> 8, Odd List: None
+2. Input: 1 -> 3 -> 5 -> 7 -> 9
+Output: 1 -> 3 -> 5 -> 7 -> 9
 
-Example 3:
-Input:  Linked List: 1 -> 3 -> 5 -> 7
-Output:  Even List: None, Odd List: 1 -> 3 -> 5 -> 7
+3. Input: 2 -> 4 -> 6 -> 8
+Output: 2 -> 4 -> 6 -> 8
 
-Constraints:
-- The linked list may contain multiple nodes.
-- The value of each node is an integer.
-- The linked list may contain both even and odd numbers.
-- The nodes may be in any order in the linked list.
-```
+**Constraints:**
+
+* The linked list is singly linked.
+* The input linked list may be empty.
+* The nodes in the linked list contain non-negative integers.
+
+Note: This problem statement is a direct extraction from the provided Python code. I have removed any solution code and only kept the problem description and examples.
