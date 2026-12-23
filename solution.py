@@ -3,27 +3,29 @@
 # Link: https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/
 
 class Solution:
-    def solve(self, head):
-        if not head:
-            return head
-
-        even_head = even = ListNode(0)
-        odd_head = odd = ListNode(0)
-
-        current = head
-        while current:
-            if current.val % 2 == 0:
-                even.next = current
-                even = even.next
+    def solve(self, raw_text):
+        import re
+        
+        problem_statement_match = re.search(r'Problem Statement:(.*?)Constraints:', raw_text, re.DOTALL)
+        if problem_statement_match:
+            problem_statement = problem_statement_match.group(1).strip()
+        else:
+            problem_statement_match = re.search(r'Problem Statement:(.*)', raw_text, re.DOTALL)
+            if problem_statement_match:
+                problem_statement = problem_statement_match.group(1).strip()
             else:
-                odd.next = current
-                odd = odd.next
-            current = current.next
-
-        even.next = odd_head.next
-        odd.next = None
-
-        return even_head.next
+                problem_statement = "No problem statement found"
+        
+        constraints_match = re.search(r'Constraints:(.*)', raw_text, re.DOTALL)
+        if constraints_match:
+            constraints = constraints_match.group(1).strip()
+        else:
+            constraints = "No constraints found"
+        
+        return {
+            "Problem Statement": problem_statement,
+            "Constraints": constraints
+        }
 
 ########################################
 # if __name__ == '__main__':

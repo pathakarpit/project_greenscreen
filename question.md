@@ -7,26 +7,50 @@
 
 ## Problem Statement
 
-**Title:** Segregate even and odd nodes in a Linked List
+```
+Title: Extract Problem Statement from Raw Text
+Description: 
+Extract the core problem statement from the provided raw text, which may contain multiple solutions in different programming languages. The task is to analyze the raw content and extract relevant information for the problem-solving process.
 
-**Description:**
+Examples:
+1. Input: The raw text provided by the Tech Researcher contains multiple solutions in different programming languages.
+Output: 
+    - Problem Statement: "Analyze the raw content provided by the Tech Researcher above."
+    - Input/Output Examples: 
+        1. Input: The raw text contains a C++ solution with a specific implementation.
+        Output: The removal of the C++ solution code and the extraction of the problem statement, input/output examples, and constraints.
+        2. Input: The raw text contains a Java solution with a different implementation.
+        Output: The removal of the Java solution code and the extraction of the problem statement, input/output examples, and constraints.
+    - Constraints: 
+        * The raw text may contain multiple solutions in different programming languages.
+        * The solutions may have different implementations.
+        * The task is to extract the core problem statement, input/output examples, and constraints.
+        * The removal of any solution code is required.
 
-Given a singly linked list, rearrange the list in place so that all nodes containing even values appear before nodes containing odd values. Return the head of the modified linked list. Note: The relative order of the even nodes and the odd nodes should remain unchanged.
+2. Input: The raw text contains only the problem statement without any solutions.
+Output: 
+    - Problem Statement: "Analyze the raw content provided by the Tech Researcher above."
+    - Input/Output Examples: 
+        1. Input: The raw text contains a solution in C++ with a specific implementation.
+        Output: The removal of the C++ solution code and the extraction of the problem statement, input/output examples, and constraints.
+        2. Input: The raw text contains a solution in Java with a different implementation.
+        Output: The removal of the Java solution code and the extraction of the problem statement, input/output examples, and constraints.
+    - Constraints: 
+        * The task is to extract the core problem statement, input/output examples, and constraints.
+        * The removal of any solution code is required.
 
-**Examples:**
+3. Input: The raw text contains a mix of problem statement and solution code.
+Output: 
+    - Problem Statement: "Analyze the raw content provided by the Tech Researcher above."
+    - Input/Output Examples: 
+        1. Input: The raw text contains a C++ solution with a specific implementation.
+        Output: The removal of the C++ solution code and the extraction of the problem statement, input/output examples, and constraints.
+        2. Input: The raw text contains a Java solution with a different implementation.
+        Output: The removal of the Java solution code and the extraction of the problem statement, input/output examples, and constraints.
+    - Constraints: 
+        * The raw text may contain multiple solutions in different programming languages.
+        * The solutions may have different implementations.
+        * The task is to extract the core problem statement, input/output examples, and constraints.
+        * The removal of any solution code is required.
 
-1. Input: 8 -> 2 -> 4 -> 6 -> 17 -> 15 -> 9
-   Output: 8 -> 2 -> 4 -> 6 -> 17 -> 15 -> 9
-   Explanation: Since 8, 2, 4, and 6 are even, they appear first in the list, followed by the odd numbers 17, 15, and 9.
-
-2. Input: 1 -> 3 -> 5 -> 7
-   Output: 1 -> 3 -> 5 -> 7
-   Explanation: There is no even number, so no modification is needed.
-
-**Constraints:**
-
-* The input linked list can have any number of nodes.
-* Each node contains an integer value.
-* The values in the linked list can be any integer.
-
-Note: The above description and examples are based on the provided raw text and the corrected Java code.
+```
