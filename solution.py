@@ -3,29 +3,44 @@
 # Link: https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/
 
 class Solution:
-    def solve(self, raw_text):
-        import re
-        
-        problem_statement_match = re.search(r'Problem Statement:(.*?)Constraints:', raw_text, re.DOTALL)
-        if problem_statement_match:
-            problem_statement = problem_statement_match.group(1).strip()
-        else:
-            problem_statement_match = re.search(r'Problem Statement:(.*)', raw_text, re.DOTALL)
-            if problem_statement_match:
-                problem_statement = problem_statement_match.group(1).strip()
+    class ListNode:
+        def __init__(self, val=0, next=None):
+            self.val = val
+            self.next = next
+
+    def solve(self, head: ListNode) -> ListNode:
+        if not head:
+            return head
+
+        even_head = None
+        even_tail = None
+        odd_head = None
+        odd_tail = None
+
+        current = head
+        while current:
+            if current.val % 2 == 0:
+                if not even_head:
+                    even_head = current
+                    even_tail = even_head
+                else:
+                    even_tail.next = current
+                    even_tail = current
             else:
-                problem_statement = "No problem statement found"
-        
-        constraints_match = re.search(r'Constraints:(.*)', raw_text, re.DOTALL)
-        if constraints_match:
-            constraints = constraints_match.group(1).strip()
+                if not odd_head:
+                    odd_head = current
+                    odd_tail = odd_head
+                else:
+                    odd_tail.next = current
+                    odd_tail = current
+            current = current.next
+
+        if even_tail:
+            even_tail.next = odd_head
         else:
-            constraints = "No constraints found"
-        
-        return {
-            "Problem Statement": problem_statement,
-            "Constraints": constraints
-        }
+            even_head = odd_head
+
+        return even_head
 
 ########################################
 # if __name__ == '__main__':
