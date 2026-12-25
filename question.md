@@ -7,22 +7,29 @@
 
 ## Problem Statement
 
-Title: Segregate Even and Odd Elements in a Linked List
+**Title:** 
+Linked List Reorder: Odd and Even Nodes
 
-Description: Write a function to separate even and odd elements in a linked list and return the head of the result list, which starts with even nodes.
+**Description:**
+Given a singly linked list, reorder the nodes so that all odd-numbered nodes come first, followed by all even-numbered nodes. Do this in-place, with O(1) extra space complexity and O(n) time complexity.
 
-Examples:
-1. Input: 1 -> 2 -> 3 -> 4 -> 5
-   Output: 2 -> 4 -> 1 -> 3 -> 5
+**Examples:**
+1. Input: 
+        1 -> 2 -> 3 -> 4 -> 5
+        Output:
+        1 -> 3 -> 5 -> 2 -> 4
 
-2. Input: 10 -> 20 -> 30 -> 40 -> 50
-   Output: 10 -> 20 -> 30 -> 40 -> 50
+2. Input: 
+        1 -> 2 -> 3 -> 4 -> 5 -> 6
+        Output:
+        1 -> 3 -> 5 -> 2 -> 4 -> 6
 
-3. Input: 1 -> 3 -> 5 -> 7 -> 9
-   Output: 1 -> 3 -> 5 -> 7 -> 9
+3. Input: 
+        1 -> 2 -> 3 -> 4
+        Output:
+        1 -> 3 -> 2 -> 4
 
-Constraints:
-- The linked list may contain nodes with negative values.
-- The linked list may be empty (i.e., only the head node is NULL).
-- The size of the linked list is not limited.
-- The linked list nodes do not contain any additional information (e.g., no weights or indices).
+**Constraints:**
+1. The linked list nodes contain non-negative integers.
+2. The linked list is singly linked, meaning each node only has a reference to the next node in the list.
+3. 1 <= N <= 10^5, where N is the number of nodes in the linked list.
