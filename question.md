@@ -7,29 +7,41 @@
 
 ## Problem Statement
 
-**Title:** 
-Linked List Reorder: Odd and Even Nodes
+```markdown
+# Problem Statement
+Rearrange the nodes of a singly linked list such that all nodes containing even values appear before nodes containing odd values.
 
-**Description:**
-Given a singly linked list, reorder the nodes so that all odd-numbered nodes come first, followed by all even-numbered nodes. Do this in-place, with O(1) extra space complexity and O(n) time complexity.
+# Description
+Given the head of a singly linked list, modify the list in place to have even values first, followed by odd values.
 
-**Examples:**
-1. Input: 
-        1 -> 2 -> 3 -> 4 -> 5
-        Output:
-        1 -> 3 -> 5 -> 2 -> 4
+# Examples
+### Example 1: Even values first
+Input: 
+8 -> 2 -> 4 -> 6 -> 17 -> 15 -> 9
+Output: 
+8 -> 2 -> 4 -> 6 -> 17 -> 15 -> 9
+Explanation: Even values (8, 2, 4, 6) appear before odd values (17, 15, 9).
 
-2. Input: 
-        1 -> 2 -> 3 -> 4 -> 5 -> 6
-        Output:
-        1 -> 3 -> 5 -> 2 -> 4 -> 6
+### Example 2: No even values
+Input: 
+1 -> 3 -> 5 -> 7
+Output: 
+1 -> 3 -> 5 -> 7
+Explanation: No even values, so the original list remains unchanged.
 
-3. Input: 
-        1 -> 2 -> 3 -> 4
-        Output:
-        1 -> 3 -> 2 -> 4
+### Example 3: Mixed even and odd values
+Input: 
+1 -> 3 -> 4 -> 6 -> 8 -> 9
+Output: 
+4 -> 6 -> 8 -> 1 -> 3 -> 9
+Explanation: Even values (4, 6, 8) appear before odd values (1, 3, 9).
 
-**Constraints:**
-1. The linked list nodes contain non-negative integers.
-2. The linked list is singly linked, meaning each node only has a reference to the next node in the list.
-3. 1 <= N <= 10^5, where N is the number of nodes in the linked list.
+# Constraints
+* Singly linked list
+* Integers as node values
+* Time complexity: O(n), where n is the number of nodes
+* Space complexity: O(1), excluding the input list
+
+# Solution
+Implement the `divide` function to rearrange the linked list in place.
+```
