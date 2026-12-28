@@ -3,16 +3,22 @@
 # Link: https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/
 
 class Solution:
-    def solve(self, input_data):
-        # Implement the optimized O(n) approach here
-        pass
-
-Here is the code that meets the requirements:
-
-class Solution:
-    def solve(self, input_data):
-        # Implement the optimized O(n) approach here
-        pass
+    def solve(self, head: ListNode) -> ListNode:
+        if not head or not head.next:
+            return head
+        
+        even_head = head.next
+        even = head.next
+        odd = head
+        
+        while even and even.next:
+            odd.next = even.next
+            odd = odd.next
+            even.next = odd.next
+            even = even.next
+        
+        odd.next = even_head
+        return head
 
 ########################################
 # if __name__ == '__main__':
