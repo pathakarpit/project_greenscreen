@@ -3,22 +3,39 @@
 # Link: https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/
 
 class Solution:
-    def solve(self, head: ListNode) -> ListNode:
-        if not head or not head.next:
-            return head
+    def solve(self, head):
+        even_head = None
+        odd_head = None
+        even_tail = None
+        odd_tail = None
         
-        even_head = head.next
-        even = head.next
-        odd = head
+        current = head
+        while current:
+            if current.val % 2 == 0:
+                if even_head is None:
+                    even_head = current
+                    even_tail = even_head
+                else:
+                    even_tail.next = current
+                    even_tail = even_tail.next
+            else:
+                if odd_head is None:
+                    odd_head = current
+                    odd_tail = odd_head
+                else:
+                    odd_tail.next = current
+                    odd_tail = odd_tail.next
+            current = current.next
         
-        while even and even.next:
-            odd.next = even.next
-            odd = odd.next
-            even.next = odd.next
-            even = even.next
+        if even_tail:
+            even_tail.next = None
+        if odd_tail:
+            odd_tail.next = None
         
-        odd.next = even_head
-        return head
+        if even_head:
+            return even_head, odd_head
+        else:
+            return None, odd_head
 
 ########################################
 # if __name__ == '__main__':
