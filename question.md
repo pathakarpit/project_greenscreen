@@ -7,30 +7,19 @@
 
 ## Problem Statement
 
-```python
-Title: Even-Odd Linked List Division
-Description:
-Given the head of a singly linked list, divide the linked list into two parts: one with even numbers and the other with odd numbers.
+**Title:** Even Odd Linked List Partition
 
-Examples:
+**Description:**
 
-Example 1:
-Input: 0 -> 1 -> 4 -> 6 -> 9 -> 10 -> 11
-Output: Even: 0 -> 4 -> 6 -> 10
-         Odd: 1 -> 9 -> 11
+Given a singly linked list, partition it so that all nodes with even values come before all nodes with odd values.
 
-Example 2:
-Input: 1 -> 3 -> 5 -> 7 -> 9
-Output: Even: 
-         Odd: 1 -> 3 -> 5 -> 7 -> 9
+**Examples:**
 
-Example 3:
-Input: 2 -> 4 -> 6 -> 8 -> 10
-Output: Even: 2 -> 4 -> 6 -> 8 -> 10
-         Odd: 
+1. **Input:** 0 -> 1 -> 4 -> 6 -> 9 -> 10 -> 11
+   **Output:** 0 -> 2 -> 4 -> 6 -> 10 -> 11 -> 1 -> 9
+2. **Input:** 1 -> 3 -> 5 -> 7 -> 9
+   **Output:** None (as there are no even values in the list)
+3. **Input:** 2 -> 4 -> 6 -> 8
+   **Output:** 2 -> 4 -> 6 -> 8 (no change needed)
 
-Constraints:
-- The linked list contains at least one node.
-- The linked list contains at most 10^5 nodes.
-- The data values in the linked list are integers.
-```
+**Constraints:** 1 <= N <= 10^5 (where N is the number of nodes in the linked list), 0 <= node.data <= 10^9 (where node.data is the value stored in each node)
