@@ -7,19 +7,23 @@
 
 ## Problem Statement
 
-**Title:** Even Odd Linked List Partition
+**Title:** Segregate Even and Odd Elements in a Linked List
 
-**Description:**
-
-Given a singly linked list, partition it so that all nodes with even values come before all nodes with odd values.
+**Description:** Write a function that takes the head of a linked list as input and returns the head of a new linked list where all even elements are segregated from the odd elements.
 
 **Examples:**
 
-1. **Input:** 0 -> 1 -> 4 -> 6 -> 9 -> 10 -> 11
-   **Output:** 0 -> 2 -> 4 -> 6 -> 10 -> 11 -> 1 -> 9
-2. **Input:** 1 -> 3 -> 5 -> 7 -> 9
-   **Output:** None (as there are no even values in the list)
-3. **Input:** 2 -> 4 -> 6 -> 8
-   **Output:** 2 -> 4 -> 6 -> 8 (no change needed)
+1. Input: 2 -> 1 -> 4 -> 3 -> 5
+Output: 4 -> 2 -> 1 -> 3 -> 5
+2. Input: 1 -> 3 -> 5
+Output: 1 -> 3 -> 5
+3. Input: 2 -> 4 -> 6 -> 8
+Output: 2 -> 4 -> 6 -> 8
 
-**Constraints:** 1 <= N <= 10^5 (where N is the number of nodes in the linked list), 0 <= node.data <= 10^9 (where node.data is the value stored in each node)
+**Constraints:**
+
+* The input linked list may be empty.
+* The linked list may contain multiple even and odd elements.
+* The even elements should be placed before the odd elements in the output linked list.
+
+Note: The input linked list is represented as a sequence of nodes, where each node has an integer value and a reference to the next node in the list. The output linked list is also represented as a sequence of nodes, with the same format as the input list.

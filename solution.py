@@ -4,11 +4,11 @@
 
 class Solution:
     class ListNode:
-        def __init__(self, data=0, next=None):
-            self.data = data
+        def __init__(self, val=0, next=None):
+            self.val = val
             self.next = next
 
-    def solve(self, head):
+    def solve(self, head: ListNode) -> ListNode:
         if not head:
             return None
 
@@ -19,7 +19,7 @@ class Solution:
         current = head
 
         while current:
-            if current.data % 2 == 0:
+            if current.val % 2 == 0:
                 even_tail.next = current
                 even_tail = even_tail.next
             else:
@@ -29,6 +29,7 @@ class Solution:
 
         even_tail.next = odd_head.next
         odd_tail.next = None
+
         return even_head.next
 
 ########################################
