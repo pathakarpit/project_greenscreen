@@ -10,12 +10,12 @@ class Solution:
 
     def solve(self, head: ListNode) -> ListNode:
         if not head:
-            return None
+            return head
 
-        even_head = ListNode(0)
         odd_head = ListNode(0)
-        even_tail = even_head
+        even_head = ListNode(0)
         odd_tail = odd_head
+        even_tail = even_head
         current = head
 
         while current:
@@ -27,10 +27,20 @@ class Solution:
                 odd_tail = odd_tail.next
             current = current.next
 
-        even_tail.next = odd_head.next
+        even_tail.next = None
         odd_tail.next = None
 
-        return even_head.next
+        even_head = even_head.next
+        odd_head = odd_head.next
+
+        if even_head:
+            current = even_head
+            while current.next:
+                current = current.next
+            current.next = odd_head
+            return even_head
+        else:
+            return odd_head
 
 ########################################
 # if __name__ == '__main__':

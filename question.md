@@ -7,23 +7,24 @@
 
 ## Problem Statement
 
-**Title:** Segregate Even and Odd Elements in a Linked List
+**Problem Statement:**
 
-**Description:** Write a function that takes the head of a linked list as input and returns the head of a new linked list where all even elements are segregated from the odd elements.
+Separate a linked list into two lists, one containing even numbers and the other containing odd numbers, without using extra space and in O(n) time complexity.
 
 **Examples:**
 
-1. Input: 2 -> 1 -> 4 -> 3 -> 5
-Output: 4 -> 2 -> 1 -> 3 -> 5
-2. Input: 1 -> 3 -> 5
-Output: 1 -> 3 -> 5
-3. Input: 2 -> 4 -> 6 -> 8
-Output: 2 -> 4 -> 6 -> 8
+1. Input: `1 -> 2 -> 3 -> 4 -> 5` 
+   Output: `2 -> 4 -> 1 -> 3 -> 5`
+
+2. Input: `2 -> 4 -> 6` 
+   Output: `2 -> 4 -> 6`
+
+3. Input: `1 -> 3 -> 5` 
+   Output: `1 -> 3 -> 5`
 
 **Constraints:**
 
-* The input linked list may be empty.
-* The linked list may contain multiple even and odd elements.
-* The even elements should be placed before the odd elements in the output linked list.
+- The linked list is non-empty and contains N nodes, where 1 <= N <= 10^5.
+- Each node contains a non-negative integer value.
 
-Note: The input linked list is represented as a sequence of nodes, where each node has an integer value and a reference to the next node in the list. The output linked list is also represented as a sequence of nodes, with the same format as the input list.
+Note: The original code snippet is removed, and the focus is on the problem statement, examples, and constraints.
