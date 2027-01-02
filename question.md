@@ -7,24 +7,24 @@
 
 ## Problem Statement
 
-**Problem Statement:**
+**Title:** Separate Even and Odd Nodes in a Linked List
 
-Separate a linked list into two lists, one containing even numbers and the other containing odd numbers, without using extra space and in O(n) time complexity.
+**Description:** 
+Given a linked list containing integers, separate the even and odd nodes while maintaining their original order. If there are no even nodes, return the original linked list.
 
 **Examples:**
 
-1. Input: `1 -> 2 -> 3 -> 4 -> 5` 
-   Output: `2 -> 4 -> 1 -> 3 -> 5`
+1. Input: `0 -> 1 -> 4 -> 6 -> 9 -> 10 -> 11`
+Output: `0 -> 4 -> 6 -> 10 -> 1 -> 9 -> 11`
 
-2. Input: `2 -> 4 -> 6` 
-   Output: `2 -> 4 -> 6`
+2. Input: `1 -> 3 -> 5 -> 7 -> 9`
+Output: `1 -> 3 -> 5 -> 7 -> 9` (no even nodes)
 
-3. Input: `1 -> 3 -> 5` 
-   Output: `1 -> 3 -> 5`
+3. Input: `2 -> 4 -> 6 -> 8 -> 10`
+Output: `2 -> 4 -> 6 -> 8 -> 10`
 
-**Constraints:**
+**Constraints:** 
 
-- The linked list is non-empty and contains N nodes, where 1 <= N <= 10^5.
-- Each node contains a non-negative integer value.
-
-Note: The original code snippet is removed, and the focus is on the problem statement, examples, and constraints.
+- The linked list contains non-negative integers.
+- The input list is not empty.
+- The maximum number of nodes in the list is 10^5.
